@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR2p0061/v1
 canonical_location: https://kanripo.org/bkk/KR2p0061/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 楚竹書
   identifiers:
@@ -17,9 +17,14 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR2p0061_001.yaml, hash: 'sha256:52d2aa798416c666bcd6be8a45d90f19df95b2d6a3c6f0a4da56ed9d19d58b90'}
+  - seq: 1
+    filename: KR2p0061_001.yaml
+    hash: sha256:52d2aa798416c666bcd6be8a45d90f19df95b2d6a3c6f0a4da56ed9d19d58b90
   markers:
-  - {seq: 1, role: markers, filename: assets/KR2p0061_001.markers.yaml, hash: 'sha256:db9a030ee8b578cedf3c5d3dbdfca69277b2b8226e5f0e18bf6892a76c911dc8'}
+  - seq: 1
+    role: markers
+    filename: assets/KR2p0061_001.markers.yaml
+    hash: sha256:db9a030ee8b578cedf3c5d3dbdfca69277b2b8226e5f0e18bf6892a76c911dc8
 table_of_contents:
 - ref:
     seq: 1
@@ -31,6 +36,6 @@ table_of_contents:
   label: ''
   type: section
   level: 1
-hash: sha256:34a371602a188be310b5d41b5491f3c0a40df57f52bd3d0c9e5455fc65ad8dce
+hash: sha256:ab62ad19e185c3178d810019338e306571b1dd16cd6d611ff716feb5242cbb69
 editions:
 - short: tls
